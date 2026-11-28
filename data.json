@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T15:50:25.785Z",
+ "updated": "2026-11-28T14:45:19.572Z",
  "nd": {
   "points": 419,
   "games": 11,
@@ -637,7 +637,7 @@
   "145": {
    "name": "Ole Miss",
    "conf": "SEC",
-   "w": 4,
+   "w": 5,
    "l": 4,
    "games": [
     {
@@ -716,10 +716,10 @@
      "date": "2026-11-27T17:00Z",
      "opp": "Mississippi St",
      "home": true,
-     "done": false,
-     "win": false,
+     "done": true,
+     "win": true,
      "loss": false,
-     "score": ""
+     "score": "41-17"
     }
    ],
    "espnName": "Ole Miss Rebels",
@@ -984,7 +984,7 @@
    "name": "Ohio",
    "conf": "MAC",
    "w": 6,
-   "l": 1,
+   "l": 2,
    "games": [
     {
      "date": "2026-10-03T19:30Z",
@@ -1053,10 +1053,10 @@
      "date": "2026-11-27T17:00Z",
      "opp": "Toledo",
      "home": true,
-     "done": false,
+     "done": true,
      "win": false,
-     "loss": false,
-     "score": ""
+     "loss": true,
+     "score": "31-34"
     }
    ],
    "espnName": "Ohio Bobcats",
@@ -1239,7 +1239,7 @@
    "name": "Texas A&M",
    "conf": "SEC",
    "w": 1,
-   "l": 7,
+   "l": 8,
    "games": [
     {
      "date": "2026-09-19T19:40Z",
@@ -1317,10 +1317,10 @@
      "date": "2026-11-28T00:30Z",
      "opp": "Texas",
      "home": true,
-     "done": false,
+     "done": true,
      "win": false,
-     "loss": false,
-     "score": ""
+     "loss": true,
+     "score": "6-16"
     }
    ],
    "espnName": "Texas A&M Aggies",
@@ -1329,7 +1329,7 @@
   "251": {
    "name": "Texas",
    "conf": "SEC",
-   "w": 6,
+   "w": 7,
    "l": 2,
    "games": [
     {
@@ -1408,10 +1408,10 @@
      "date": "2026-11-28T00:30Z",
      "opp": "Texas A&M",
      "home": false,
-     "done": false,
-     "win": false,
+     "done": true,
+     "win": true,
      "loss": false,
-     "score": ""
+     "score": "16-6"
     }
    ],
    "espnName": "Texas Longhorns",
@@ -1966,7 +1966,7 @@
   "2649": {
    "name": "Toledo",
    "conf": "MAC",
-   "w": 6,
+   "w": 7,
    "l": 1,
    "games": [
     {
@@ -2036,10 +2036,10 @@
      "date": "2026-11-27T17:00Z",
      "opp": "Ohio",
      "home": false,
-     "done": false,
-     "win": false,
+     "done": true,
+     "win": true,
      "loss": false,
-     "score": ""
+     "score": "34-31"
     }
    ],
    "espnName": "Toledo Rockets",
